@@ -53,7 +53,7 @@ class ArvoreB_0318:
             i += 1
 
         if len(no.filhos[i].chaves) == (2 * self.T - 1):
-            self.dividir_filho_0318(no, i)
+            self.dividir_filho_b_0318(no, i)
             if chave > no.chaves[i]:
                 i += 1
 
