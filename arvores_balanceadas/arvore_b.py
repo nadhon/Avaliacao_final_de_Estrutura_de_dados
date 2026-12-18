@@ -12,7 +12,7 @@ class ArvoreB_0318:
         self.raiz = NoB(folha=True)
         self.contador_divisoes = 0
 
-    def dividir_filho_0318(self, pai, i):
+    def dividir_filho_b_0318(self, pai, i):
         t = self.T
         cheio = pai.filhos[i]
         novo = NoB(folha=cheio.folha)
@@ -29,19 +29,19 @@ class ArvoreB_0318:
         pai.chaves.insert(i, mediana)
         self.contador_divisoes += 1
 
-    def inserir_0318(self, chave):
+    def inserir_b_0318(self, chave):
         raiz = self.raiz
         if len(raiz.chaves) == (2 * self.T - 1):
             # raiz cheia, cria novas raizes e divide a antiga
             nova_raiz = NoB(folha=False)
             nova_raiz.filhos.append(raiz)
             self.raiz = nova_raiz
-            self.dividir_filho_0318(nova_raiz, 0)
-            self.inserir_nao_cheio_0318(nova_raiz, chave)
+            self.dividir_filho_b_0318(nova_raiz, 0)
+            self.inserir_nao_cheio_b_0318(nova_raiz, chave)
         else:
-            self.inserir_nao_cheio_0318(raiz, chave)
+            self.inserir_nao_cheio_b_0318(raiz, chave)
 
-    def inserir_nao_cheio_0318(self, no, chave):
+    def inserir_nao_cheio_b_0318(self, no, chave):
         if no.folha:
             # insere a chave no nó folha
             no.chaves.append(chave)
@@ -57,7 +57,7 @@ class ArvoreB_0318:
             if chave > no.chaves[i]:
                 i += 1
 
-        self.inserir_nao_cheio_0318(no.filhos[i], chave)
+        self.inserir_nao_cheio_b_0318(no.filhos[i], chave)
 
     def busca_b_0318(self, chave, no=None):
         if no is None:
@@ -86,7 +86,7 @@ class ArvoreB_0318:
 
 b = ArvoreB_0318()
 for c in [50, 23, 71, 18, 35, 63, 6, 93]:
-    b.inserir_0318(c)
+    b.inserir_b_0318(c)
 
 print("Divisões", b.contador_divisoes)
 print("Em ordem:", b.percurso_em_ordem_0318())
