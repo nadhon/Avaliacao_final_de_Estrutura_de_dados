@@ -1,0 +1,57 @@
+commit 3facb7ca18982f5652b5dfc25b59d701f4f35b50
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Sat Dec 19 19:14:03 2026 -0300
+
+    Update arvore_rubro_negra.py
+
+ arvores_balanceadas/arvore_rubro_negra.py | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+commit 10915d3a39ba135f0a34b23bf7d1a75bb3bc9e1d
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Fri Dec 18 16:59:35 2026 -0300
+
+    Update arvore_b.py
+
+ arvores_balanceadas/arvore_b.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit d528f068ea9616960cd94be8dd7113700c54252b
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Fri Dec 18 16:47:08 2026 -0300
+
+    Renomeei os métodos de `ArvoreB_0318` para deixá-los mais consistentes e claros, e atualizei a lógica de inserção de acordo.
+
+ arvores_balanceadas/arvore_b +.py | 102 ++++++++++++++++++++++++++++++++++++++
+ arvores_balanceadas/arvore_b.py   |  16 +++---
+ 2 files changed, 110 insertions(+), 8 deletions(-)
+
+commit 224c4cbd691f0c73e75f4a23c72056b278d7c1d7
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Thu Dec 17 23:17:02 2026 -0300
+
+    criação da arvore b e implementação das funções de rotação, remoção e pintura das folhas
+
+ arvores_balanceadas/arvore_b.py           |  94 +++++++++++++++
+ arvores_balanceadas/arvore_rubro_negra.py | 190 +++++++++++++++++++++++++++++-
+ 2 files changed, 281 insertions(+), 3 deletions(-)
+
+commit 64fafbbfd9cdb4e2c20a2a8428072f35a8abb037
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Wed Dec 16 21:34:14 2026 -0300
+
+    Create arvore_rubro_negra.py
+
+ arvores_balanceadas/arvore_rubro_negra.py | 63 +++++++++++++++++++++++++++++++
+ 1 file changed, 63 insertions(+)
+
+commit 0bcb4c0f4745891fe21c74e5cec991ed9d458e0f
+Author: Nadhon(LADINO) <70290966+nadhon@users.noreply.github.com>
+Date:   Wed Dec 16 09:47:33 2026 -0300
+
+    Initial commit
+
+ .gitattributes |   2 +
+ .gitignore     | 160 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ README.md      |   2 +
+ 3 files changed, 164 insertions(+)
