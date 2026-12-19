@@ -239,9 +239,20 @@ class ArvoreRubroNegra:
                 return -1 # Retorna -1 para indicar que a propriedade 5 foi violada.
             return altura_esq + (1 if no.cor == "PRETO" else 0) # Retorna o número de nós pretos no caminho até a folha.
         return verificar_no(self.raiz) != -1
+    
+    def listar_0318(self):
+        resultado = []
+        def percorrer(no):
+            if no == self.folha_vazia:
+                return
+            percorrer(no.esquerda)
+            resultado.append((no.chave, no.cor))
+        percorrer(self.raiz)
+        return resultado
 
 arv = ArvoreRubroNegra()
 for c in [10, 20, 30]:
     arv.inserir_rb_0318(c)
+print("Arvore rubro negra", arv.listar_0318())
 print("Rotações:", arv.contador_rotacoes)
 print("Válida:", arv.verificar_invariantes())
